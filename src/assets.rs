@@ -23,6 +23,7 @@ pub struct Scene {
 #[derive(geng::asset::Load, Deserialize)]
 #[load(serde = "toml")]
 pub struct SceneConfig {
+    pub camera_pos: vec2<f32>,
     pub berry: BerryConfig,
 }
 

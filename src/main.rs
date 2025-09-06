@@ -18,21 +18,39 @@ pub struct Vertex {
     pub a_uv: vec2<f32>,
 }
 
+struct Scene {
+    index: usize,
+    berries: Vec<Berry>,
+}
+
+impl Scene {
+    fn new(assets: &Assets, index: usize) -> Self {
+        let scene_assets = &assets.scenes[index];
+        Self {
+            index,
+            berries: scene_assets
+                .config
+                .berry
+                .spawns
+                .iter()
+                .map(|&pos| Berry { pos })
+                .collect(),
+        }
+    }
+}
+
 struct Game {
     geng: Geng,
     quad: ugli::VertexBuffer<Vertex>,
     framebuffer_size: vec2<f32>,
     assets: Rc<Assets>,
-    current_scene: usize,
+    current_scene: Scene,
     camera: geng::Camera2d,
-    berries: Vec<Berry>,
 }
 
 impl Game {
     pub fn new(geng: &Geng, assets: &Rc<Assets>) -> Self {
         let options = &assets.options;
-        let current_scene_index = 0;
-        let scene = &assets.scenes[current_scene_index];
         Self {
             quad: ugli::VertexBuffer::new_static(
                 geng.ugli(),
@@ -47,19 +65,12 @@ impl Game {
             geng: geng.clone(),
             framebuffer_size: vec2::splat(1.0),
             assets: assets.clone(),
-            current_scene: current_scene_index,
+            current_scene: Scene::new(assets, 0),
             camera: geng::Camera2d {
                 center: vec2::ZERO,
                 rotation: Angle::ZERO,
                 fov: geng::Camera2dFov::Vertical(options.fov),
             },
-            berries: scene
-                .config
-                .berry
-                .spawns
-                .iter()
-                .map(|&pos| Berry { pos })
-                .collect(),
         }
     }
     fn draw_image(
@@ -92,27 +103,42 @@ impl Game {
             },
         );
     }
-}
-
-impl geng::State for Game {
-    fn draw(&mut self, framebuffer: &mut ugli::Framebuffer) {
-        self.framebuffer_size = framebuffer.size().map(|x| x as f32);
-        ugli::clear(framebuffer, Some(Rgba::BLACK), None, None);
-        let scene = &self.assets.scenes[self.current_scene];
+    fn draw_scene(&self, framebuffer: &mut ugli::Framebuffer, scene: &Scene) {
+        let scene_assets = &self.assets.scenes[scene.index];
         self.draw_image(
             framebuffer,
             vec2::ZERO,
             self.assets.options.fov,
-            &scene.background,
+            &scene_assets.background,
         );
-        for berry in &self.berries {
+        for berry in &self.current_scene.berries {
             self.draw_image(
                 framebuffer,
                 berry.pos,
-                scene.config.berry.size,
-                &scene.berry,
+                scene_assets.config.berry.size,
+                &scene_assets.berry,
             );
         }
+    }
+}
+
+impl geng::State for Game {
+    fn update(&mut self, delta_time: f64) {
+        let _delta_time = delta_time as f32;
+        if self.current_scene.berries.is_empty() {
+            self.current_scene = Scene::new(
+                &self.assets,
+                (self.current_scene.index + 1) % self.assets.scenes.len(),
+            );
+        }
+    }
+    fn draw(&mut self, framebuffer: &mut ugli::Framebuffer) {
+        self.framebuffer_size = framebuffer.size().map(|x| x as f32);
+        ugli::clear(framebuffer, Some(Rgba::BLACK), None, None);
+        self.camera.center = self.assets.scenes[self.current_scene.index]
+            .config
+            .camera_pos;
+        self.draw_scene(framebuffer, &self.current_scene);
     }
     fn handle_event(&mut self, event: geng::Event) {
         match event {
@@ -125,13 +151,13 @@ impl geng::State for Game {
                         .screen_to_world(self.framebuffer_size, cursor_pos.map(|x| x as f32));
                     dbg!(cursor_pos);
 
-                    let scene = &self.assets.scenes[self.current_scene];
-                    let clicked_berry = self
-                        .berries
-                        .iter()
-                        .position(|e| (e.pos - cursor_pos).len() < scene.config.berry.size / 2.0);
+                    let scene = &self.assets.scenes[self.current_scene.index];
+                    let clicked_berry =
+                        self.current_scene.berries.iter().position(|e| {
+                            (e.pos - cursor_pos).len() < scene.config.berry.size / 2.0
+                        });
                     if let Some(clicked_berry) = clicked_berry {
-                        self.berries.remove(clicked_berry);
+                        self.current_scene.berries.remove(clicked_berry);
                     }
                 }
             }
