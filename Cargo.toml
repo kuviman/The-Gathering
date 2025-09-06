@@ -4,3 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+geng = { git = "https://github.com/geng-engine/geng" }
+serde = "1"
