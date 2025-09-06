@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="2560"
+   height="1440"
+   viewBox="0 0 677.33333 380.99999"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="background.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   inkscape:export-filename="scenes/berries/background.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.35355339"
+     inkscape:cx="1001.2632"
+     inkscape:cy="695.79307"
+     inkscape:window-width="1936"
+     inkscape:window-height="1349"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer12"
+     showgrid="false" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer12"
+     inkscape:label="Layer 1">
+    <path
+       style="fill:#4e4e4e;fill-opacity:1;stroke:none;stroke-width:13.2292;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       d="m -26.9875,406.39999 1.5875,-445.029156 729.72082,20.6375 3.70417,421.745826 z"
+       id="path15" />
+    <path
+       style="fill:#2d2d2d;fill-opacity:1;stroke:none;stroke-width:13.2292;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       d="M -10.583333,30.1625 30.691666,92.074999 76.199999,14.816666 97.366665,48.683333 139.7,16.404166 l 41.80416,61.9125 68.2625,-43.920833 24.87084,38.099999 62.44166,-53.974999 59.79584,82.549997 74.61249,-72.49583 29.63334,30.162499 60.325,-34.924999 49.74166,82.02083 36.5125,-45.508331 19.05,124.354161 L 708.02499,31.75 685.27082,-67.733332 -2.6458333,-37.041666 Z"
+       id="path16" />
+    <path
+       style="fill:#2d2d2d;fill-opacity:1;stroke:none;stroke-width:13.2292;stroke-linecap:square;stroke-dasharray:none;stroke-opacity:1"
+       d="m -12.7,332.31666 106.362499,12.7 108.479161,-23.8125 78.84584,24.34167 139.17083,-22.225 70.37916,30.1625 166.6875,-16.93333 96.30833,15.875 -42.8625,76.72916 -749.299986,-17.4625 z"
+       id="path17" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="body"
+     transform="matrix(0.36819787,0,0,0.40772674,131.79546,-33.915572)">
+    <path
+       style="fill:#746434;fill-opacity:1;stroke:none;stroke-width:4.18393;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 1145.9199,680.45203 142.8833,97.12157 -11.5074,272.3213 -337.54981,22.852 L 898.51127,782.33446 1048.1071,678.5477 Z"
+       id="path25" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer6"
+     inkscape:label="basket"
+     transform="matrix(0.36819787,0,0,0.40772674,111.99368,-59.292516)"
+     style="display:inline">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#fab324;stroke-width:20.9197;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 1185.316,875.99623 -4.3153,-59.98686 -78.1544,-33.80211 -62.811,23.32823 -13.4253,69.03247"
+       id="path26" />
+    <path
+       style="display:inline;fill:#fab324;fill-opacity:1;stroke:none;stroke-width:20.9197;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 1227.0301,867.90278 c -36.9195,5.23692 -128.9784,16.66301 -128.9784,16.66301 l -118.43015,-18.09127 -15.82265,102.83461 47.4679,48.08467 180.2823,4.7609 52.2627,-40.94348 z"
+       id="path27" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="head"
+     transform="matrix(0.36819787,0,0,0.40772674,174.07514,-62.773459)">
+    <path
+       style="fill:#e2d9bf;fill-opacity:1;stroke:none;stroke-width:4.18393;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 1096.2093,632.81415 -1.3561,92.91368 -65.7737,58.57599 -126.80063,-0.67328 -66.45177,-55.88286 1.35619,-106.37941 107.13633,-57.22944 z"
+       id="path22" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:4.18393;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 1108.4148,698.12303 -280.04651,4.71302 -52.89022,-25.58493 13.47555,-54.03973 87.55818,-35.5075 7.45895,-63.9623 163.41695,-5.38631 11.5273,75.4082 93.5748,28.95135 4.0686,47.13013 z"
+       id="path23"
+       sodipodi:nodetypes="ccccccccccc" />
+    <path
+       style="fill:#e2d9bf;fill-opacity:1;stroke:#b4b4b4;stroke-width:4.18393;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 1014.1618,750.30281 -48.48268,13.1291 -56.61953,-12.45581"
+       id="path24" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Layer 2">
+    <rect
+       style="fill:#000000;fill-opacity:1;stroke-width:0.499999;stroke-linecap:round;stroke-linejoin:round"
+       id="rect15"
+       width="1280.1466"
+       height="1486.9528"
+       x="-1276.7284"
+       y="-553.76172" />
+    <rect
+       style="fill:#000000;fill-opacity:1;stroke-width:0.499999;stroke-linecap:round;stroke-linejoin:round"
+       id="rect16"
+       width="3055.9441"
+       height="1640.7754"
+       x="-1586.0829"
+       y="369.1745" />
+    <rect
+       style="fill:#000000;fill-opacity:1;stroke-width:0.499999;stroke-linecap:round;stroke-linejoin:round"
+       id="rect17"
+       width="1401.4957"
+       height="2943.1409"
+       x="676.81989"
+       y="-1076.7589" />
+    <rect
+       style="fill:#000000;fill-opacity:1;stroke-width:0.499999;stroke-linecap:round;stroke-linejoin:round"
+       id="rect18"
+       width="3790.875"
+       height="1500.6259"
+       x="-1305.7838"
+       y="2.2737368e-13"
+       transform="scale(1,-1)" />
+  </g>
+</svg>

@@ -125,6 +125,7 @@ impl Game {
 impl geng::State for Game {
     fn update(&mut self, delta_time: f64) {
         let _delta_time = delta_time as f32;
+        // return;
         if self.current_scene.berries.is_empty() {
             self.current_scene = Scene::new(
                 &self.assets,
