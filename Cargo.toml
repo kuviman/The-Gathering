@@ -4,5 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+bytemuck = "1.23.2"
 geng = { git = "https://github.com/geng-engine/geng" }
+image = "0.25.8"
+resvg = "0.45.1"
 serde = "1"
